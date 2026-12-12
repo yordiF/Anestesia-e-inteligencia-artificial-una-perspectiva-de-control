@@ -173,6 +173,8 @@ Los registros clínicos provienen de **VitalDB**, una base de datos abierta de s
 
 > Lee H-C, Park Y, Yoon SB, *et al.* VitalDB, a high-fidelity multi-parameter vital signs database in surgical patients. *Scientific Data*, 9, 279 (2022).
 
+Sitio oficial de la base de datos: <https://vitaldb.net>
+
 ---
 
 ## Autoría
